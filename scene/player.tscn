@@ -1,0 +1,23 @@
+[gd_scene load_steps=3 format=3 uid="uid://c0ck3867vvqls"]
+
+[ext_resource type="Script" uid="uid://casik7re8q820" path="res://script/player.gd" id="1_xo3ru"]
+
+[sub_resource type="SphereShape3D" id="SphereShape3D_xo3ru"]
+
+[node name="Player" type="CharacterBody3D"]
+collision_layer = 11
+collision_mask = 11
+script = ExtResource("1_xo3ru")
+
+[node name="Camera3D" type="Camera3D" parent="."]
+current = true
+fov = 100.0
+
+[node name="RayCast3D" type="RayCast3D" parent="Camera3D"]
+target_position = Vector3(0, 0, -1)
+collision_mask = 12
+
+[node name="OmniLight3D" type="OmniLight3D" parent="."]
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="."]
+shape = SubResource("SphereShape3D_xo3ru")

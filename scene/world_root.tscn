@@ -1,0 +1,33 @@
+[gd_scene load_steps=4 format=3 uid="uid://2gfd3ahsjfea"]
+
+[ext_resource type="PackedScene" uid="uid://ixcrfwoaxsxy" path="res://scene/block.tscn" id="1_tl1r7"]
+[ext_resource type="PackedScene" uid="uid://ceqmigeadm5q" path="res://scene/void.tscn" id="2_sgib1"]
+
+[sub_resource type="Environment" id="Environment_tl1r7"]
+background_mode = 1
+background_color = Color(0, 0, 0.2901961, 1)
+
+[node name="WorldRoot" type="Node3D" groups=["world_root"]]
+
+[node name="Block" parent="." instance=ExtResource("1_tl1r7")]
+
+[node name="WorldEnvironment" type="WorldEnvironment" parent="."]
+environment = SubResource("Environment_tl1r7")
+
+[node name="Void" parent="." instance=ExtResource("2_sgib1")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, -1)
+
+[node name="Void2" parent="." instance=ExtResource("2_sgib1")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 1)
+
+[node name="Void3" parent="." instance=ExtResource("2_sgib1")]
+transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, -1, 0, 4.371139e-08)
+
+[node name="Void4" parent="." instance=ExtResource("2_sgib1")]
+transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, 1, 0, -4.371139e-08)
+
+[node name="Void5" parent="." instance=ExtResource("2_sgib1")]
+transform = Transform3D(1.9106855e-15, -1, -4.371139e-08, -4.371139e-08, -4.371139e-08, 1, -1, 0, -4.371139e-08, 4.371139e-08, -1, 4.371139e-08)
+
+[node name="Void6" parent="." instance=ExtResource("2_sgib1")]
+transform = Transform3D(1.9106855e-15, -1, -4.371139e-08, -4.371139e-08, -4.371139e-08, 1, -1, 0, -4.371139e-08, -4.371139e-08, 1, -4.371139e-08)

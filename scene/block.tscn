@@ -1,0 +1,22 @@
+[gd_scene load_steps=5 format=3 uid="uid://ixcrfwoaxsxy"]
+
+[ext_resource type="Script" uid="uid://dxwq481ayj6b6" path="res://script/block.gd" id="1_xv03h"]
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_3ec8n"]
+
+[sub_resource type="BoxMesh" id="BoxMesh_nou7h"]
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_xv03h"]
+
+[node name="Block" type="StaticBody3D" groups=["block"]]
+collision_layer = 6
+collision_mask = 0
+script = ExtResource("1_xv03h")
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="."]
+shape = SubResource("BoxShape3D_3ec8n")
+
+[node name="MeshInstance3D" type="MeshInstance3D" parent="."]
+mesh = SubResource("BoxMesh_nou7h")
+skeleton = NodePath("../..")
+surface_material_override/0 = SubResource("StandardMaterial3D_xv03h")

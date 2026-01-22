@@ -1,0 +1,12 @@
+[gd_scene load_steps=3 format=3 uid="uid://sbydtqsuq6ly"]
+
+[ext_resource type="PackedScene" uid="uid://2gfd3ahsjfea" path="res://scene/world_root.tscn" id="1_v0l8b"]
+[ext_resource type="PackedScene" uid="uid://c0ck3867vvqls" path="res://scene/player.tscn" id="2_wp4xf"]
+
+[node name="main" type="Node3D"]
+
+[node name="WorldRoot" parent="." instance=ExtResource("1_v0l8b")]
+
+[node name="Player" parent="." instance=ExtResource("2_wp4xf")]
+transform = Transform3D(1, 0, 0, 0, 0.9999999, 0, 0, 0, 1.0000001, 0, 0, 1.1771863)
+ideal_speed = 0.3
